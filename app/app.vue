@@ -1,0 +1,11 @@
+<template>
+  <a
+    href="#main-content"
+    class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:rounded-lg focus:bg-primary focus:px-4 focus:py-2 focus:text-primary-foreground focus:text-sm focus:font-medium"
+  >
+    Pular para o conteúdo principal
+  </a>
+  <NuxtPage />
+  <CookieBanner />
+  <GrainOverlay />
+</template>
