@@ -4,7 +4,11 @@ Site comercial pronto para você colocar a sua marca e começar a captar leads.
 Duas páginas, ambas estáticas e otimizadas para SEO e performance:
 
 - **`/`** — home com apresentação da plataforma (chat ao vivo, IA, CRM, automações e campanhas) e formulário de captação de leads integrado ao CRM.
-- **`/calculadora`** — calculadora de receita protegida por senha, ferramenta de apoio à venda.
+- **`/calculadora`** — calculadora de custos da plataforma, protegida por senha, ferramenta de apoio à venda.
+
+> **Atalho com Claude Code**: abra a pasta do projeto no [Claude Code](https://claude.com/claude-code)
+> e peça: *"configure este site com a minha marca"*. Ele coleta seus dados (nome, logo,
+> cores, contatos), aplica tudo e orienta o deploy — o roteiro completo está no `CLAUDE.md`.
 
 ## Stack
 
@@ -82,6 +86,10 @@ Os tokens de cor ficam em **`app/assets/css/tailwind.css`** (variáveis CSS no p
 shadcn). Por padrão a paleta é **100% grayscale** (primary = grafite), pensada para
 funcionar com qualquer marca. Para adotar a cor da sua marca, ajuste os tokens
 `--primary`, `--primary-foreground` e relacionados — o restante do site acompanha.
+O mesh gradient dos heros (variáveis `--gradient-color-1..4` em `app/pages/index.vue`
+e `app/pages/calculadora.vue`) também aceita as variações da sua cor. Atenção ao
+contraste: se a sua cor for clara, use texto escuro sobre ela e nunca a cor pura
+como texto sobre fundo branco (regras detalhadas no `CLAUDE.md`).
 
 ## Logo
 
